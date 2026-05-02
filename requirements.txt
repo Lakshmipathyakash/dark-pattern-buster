@@ -1,0 +1,13 @@
+# Phase 1 — Scraper
+selenium==4.20.0
+webdriver-manager==4.0.1
+beautifulsoup4==4.12.3
+lxml==5.2.1
+requests==2.31.0
+python-dotenv==1.0.1
+
+# Phase 2 — ETL
+pydantic==2.7.0
+pandas==2.2.2
+pyarrow==16.0.0
+psycopg2-binary==2.9.9

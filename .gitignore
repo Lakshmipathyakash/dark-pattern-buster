@@ -1,0 +1,24 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# ML model weights (too large for GitHub)
+models/
+*.pt
+*.bin
+*.safetensors
+
+# HuggingFace cache
+.wdm/
+*.whl
+
+# Data (raw scraped data, processed parquet)
+data/raw/
+data/processed/
+
+# Logs
+logs/
+*.log
